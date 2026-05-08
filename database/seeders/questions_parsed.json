@@ -1,0 +1,2102 @@
+[
+    {
+        "text": "Ante un problema complejo en tu comunidad, tu primer instinto es:",
+        "options": [
+            {
+                "text": "Buscar financiamiento y organizar un modelo rentable que solucione el problema.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Analizar las causas estructurales y diseñar un sistema o herramienta para resolverlo.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Preocuparte por el bienestar físico y mental de las personas afectadas.",
+                "category": "Salud"
+            },
+            {
+                "text": "Crear una campaña visual, talleres o concientizar a través de la comunicación.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "El espacio de trabajo donde te sentirías más pleno tendría:",
+        "options": [
+            {
+                "text": "Pizarrones, colores, materiales creativos y gente dispuesta a aprender.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Pantallas con análisis de mercado, agendas de contactos y un ambiente corporativo.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Equipamiento médico, un ambiente clínico esterilizado y contacto directo con personas.",
+                "category": "Salud"
+            },
+            {
+                "text": "Equipos de alta tecnología, planos, servidores o múltiples monitores con herramientas lógicas.",
+                "category": "Ingeniería"
+            }
+        ]
+    },
+    {
+        "text": "Si tuvieras un presupuesto ilimitado para un proyecto de un año, lo gastarías en:",
+        "options": [
+            {
+                "text": "Investigar la cura de una enfermedad o mejorar un tratamiento de bienestar.",
+                "category": "Salud"
+            },
+            {
+                "text": "Desarrollar una nueva tecnología de energía renovable o una aplicación revolucionaria.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Fundar una empresa con impacto internacional y hacer crecer el capital.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Escribir un libro, dirigir una película o fundar una escuela con métodos innovadores.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Lo que más te frustra en tu día a día es:",
+        "options": [
+            {
+                "text": "El estancamiento económico o ver oportunidades de crecimiento desperdiciadas.",
+                "category": "Negocios"
+            },
+            {
+                "text": "La monotonía visual y la falta de espacios para expresar emociones o ideas.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "La ineficiencia, las cosas que no funcionan rápido o están mal estructuradas lógicamente.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "La falta de empatía y el mal cuidado personal de quienes te rodean.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Cuando quieres aprender algo nuevo por tu cuenta, prefieres:",
+        "options": [
+            {
+                "text": "Desarmar cosas, probar software, entender la lógica interna y armar prototipos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Leer sobre liderazgo, casos de éxito de marcas y estrategias de mercado.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Ver tutoriales de diseño, practicar un instrumento o leer sobre pedagogía e historia.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Leer sobre biología, nutrición, psicología o el funcionamiento del cerebro.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "¿Cuál de estos logros te haría sentir más orgulloso?",
+        "options": [
+            {
+                "text": "Ganar un premio por tu obra creativa o ver a tus alumnos triunfar en la vida.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Diseñar un rascacielos sustentable o un sistema informático utilizado por millones.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Salvar una vida o mejorar significativamente la calidad de vida de un paciente.",
+                "category": "Salud"
+            },
+            {
+                "text": "Cerrar un trato comercial que expanda tu empresa a otro continente.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Si fueras a crear un podcast, el tema principal sería:",
+        "options": [
+            {
+                "text": "Finanzas personales, emprendimiento y análisis de startups.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Técnicas para mejorar el rendimiento físico, salud mental y hábitos diarios.",
+                "category": "Salud"
+            },
+            {
+                "text": "Análisis cultural, técnicas artísticas o métodos alternativos de aprendizaje.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Innovación tecnológica, robótica, programación o nuevos materiales.",
+                "category": "Ingeniería"
+            }
+        ]
+    },
+    {
+        "text": "En una crisis inesperada (como un desastre natural), tu rol sería:",
+        "options": [
+            {
+                "text": "Contener emocionalmente a los niños, documentar lo sucedido o informar a la comunidad.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Gestionar los suministros, administrar los fondos de ayuda y coordinar la logística.",
+                "category": "Salud"
+            },
+            {
+                "text": "Brindar primeros auxilios, atención psicológica o coordinar rescates médicos.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Restaurar las telecomunicaciones, evaluar daños estructurales o reparar sistemas eléctricos.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "¿Qué tipo de documentales captan tu atención de inmediato?",
+        "options": [
+            {
+                "text": "Historias sobre el cuerpo humano, misterios médicos o el comportamiento neurológico.",
+                "category": "Salud"
+            },
+            {
+                "text": "La historia de grandes corporaciones, estafas financieras o estrategias de mercado.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Biografías de pintores, músicos, o cómo funcionan los sistemas educativos en otros países.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Los que muestran cómo se construyeron megaestructuras o cómo funcionan los viajes espaciales.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si pudieras mejorar una aplicación móvil que usas diario, te enfocarías en:",
+        "options": [
+            {
+                "text": "Añadir una función que permita monetizar mejor y atraer más alianzas comerciales.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Optimizar el código para que sea más rápida, ligera y sin errores de sistema.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Incorporar alertas que cuiden el tiempo en pantalla y promuevan la salud mental del usuario.",
+                "category": "Salud"
+            },
+            {
+                "text": "Rediseñar la interfaz para que sea más hermosa, intuitiva y visualmente estimulante.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Durante una conversación casual, te entusiasma hablar de:",
+        "options": [
+            {
+                "text": "Inteligencia artificial, nuevos gadgets, motores o procesos industriales.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Cine, música, libros, diseño de interiores o métodos de enseñanza.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Dietas, rutinas de ejercicio, avances médicos o terapias alternativas.",
+                "category": "Salud"
+            },
+            {
+                "text": "Criptomonedas, bolsa de valores, bienes raíces o ideas de negocios.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "¿Qué aspecto del mundo moderno te parece más fascinante?",
+        "options": [
+            {
+                "text": "La automatización, el procesamiento masivo de datos y la exploración espacial.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "La globalización comercial y cómo un producto llega de un lado del mundo al otro.",
+                "category": "Salud"
+            },
+            {
+                "text": "La capacidad de conectar culturas enteras a través de los medios visuales y el arte.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Los avances en genética, cirugías robóticas y la prolongación de la expectativa de vida.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "¿Cuál de estas palabras clave resuena más contigo como propósito de vida?",
+        "options": [
+            {
+                "text": "Sanación.",
+                "category": "Salud"
+            },
+            {
+                "text": "Rentabilidad.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Expresión.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Optimización.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si fueras el director de una revista, su enfoque central sería:",
+        "options": [
+            {
+                "text": "Estrategias corporativas, liderazgo directivo, marketing y economía global.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Casos clínicos, investigaciones farmacológicas y bienestar integral.",
+                "category": "Salud"
+            },
+            {
+                "text": "Tendencias en arquitectura, diseño gráfico, literatura y cultura pop.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Análisis de algoritmos, ciberseguridad, nuevos materiales y maquinaria pesada.",
+                "category": "Ingeniería"
+            }
+        ]
+    },
+    {
+        "text": "Cuando un amigo te cuenta un problema personal, tu enfoque para ayudarle es:",
+        "options": [
+            {
+                "text": "Escuchar activamente sus emociones y recomendarle hábitos para mejorar su bienestar.",
+                "category": "Salud"
+            },
+            {
+                "text": "Sugerirle un libro, una película o una actividad creativa para que se despeje y reflexione.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Analizar la raíz del problema como si fuera una ecuación y darle una solución lógica y directa.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Ayudarle a trazar un plan de acción práctico para recuperar su estabilidad financiera o laboral.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Lo que más te da satisfacción al terminar una tarea difícil es:",
+        "options": [
+            {
+                "text": "Ver que el sistema funciona perfectamente, sin errores y de manera automatizada.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Saber que generaste un beneficio tangible, cerraste una venta o cumpliste la meta financiera.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Ver que algo que imaginaste ahora tiene forma, estética y transmite un mensaje claro.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Ver la mejora en la persona a la que ayudaste y saber que aliviaste su malestar.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Imagina que te dejan solo en una habitación vacía por horas, mentalmente estarías:",
+        "options": [
+            {
+                "text": "Pensando en cómo podrías construir un mecanismo o escribir un programa para escapar.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Inventando una historia, componiendo una melodía o visualizando una obra de arte.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Diseñando un plan de negocios para una nueva idea que se te acaba de ocurrir.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Repasando cómo funciona la fisiología del cuerpo humano o analizando la psique.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "A la hora de comprar un producto nuevo, lo primero que analizas es:",
+        "options": [
+            {
+                "text": "Su relación costo-beneficio, el valor de reventa y el estatus de la marca.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Sus especificaciones técnicas, el hardware, la durabilidad y cómo fue ensamblado.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Si sus componentes no son tóxicos y cómo afecta tu bienestar a largo plazo.",
+                "category": "Salud"
+            },
+            {
+                "text": "El diseño del empaque, la estética, la tipografía y la experiencia visual de usarlo.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "¿Cuál de estos \"rompecabezas\" te divierte más resolver?",
+        "options": [
+            {
+                "text": "Entender por qué un equipo de trabajo no es productivo y reorganizar sus recursos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Descubrir la mejor manera de explicar un concepto difícil para que un niño lo entienda.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Diagnosticar por qué alguien tiene ciertos síntomas basándote en pistas y exámenes clínicos.",
+                "category": "Salud"
+            },
+            {
+                "text": "Encontrar el error en líneas de código o arreglar un motor que no arranca.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "¿Qué cualidad valoras más en un líder histórico?",
+        "options": [
+            {
+                "text": "Su empatía y dedicación para curar a los heridos durante épocas de crisis.",
+                "category": "Salud"
+            },
+            {
+                "text": "Su visión estratégica para expandir rutas comerciales y crear imperios económicos.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Su capacidad para inspirar a las masas a través de discursos y escritos inmortales.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Su ingenio para inventar herramientas o sistemas que adelantaron a su civilización.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si te dieran la oportunidad de ser aprendiz por un día de un profesional destacado, elegirías a:",
+        "options": [
+            {
+                "text": "El CEO de una multinacional o un inversionista de bolsa reconocido.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Un arquitecto de software o un ingeniero de infraestructura.",
+                "category": "Salud"
+            },
+            {
+                "text": "Un cirujano cardiovascular o un investigador pionero en neurociencias.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Un director de cine premiado o el rector de una universidad innovadora.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Tu enfoque ideal frente al manejo de datos e información es:",
+        "options": [
+            {
+                "text": "Usarlos para predecir tendencias del consumidor y maximizar ganancias.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Convertirlos en infografías atractivas o usarlos para enseñar de forma didáctica.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Analizarlos para encontrar patrones epidemiológicos o mejorar planes nutricionales.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Estructurarlos en bases de datos eficientes y crear algoritmos que los procesen.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "En un videojuego de estrategia o juego de mesa, tu estilo de juego se basa en:",
+        "options": [
+            {
+                "text": "Explorar la historia, apreciar el arte del juego o disfrutar del rol y la narrativa.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Manejar la economía interna, negociar con otros jugadores y acumular recursos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Elegir personajes de soporte, curar al equipo o mantener la vida de los demás.",
+                "category": "Salud"
+            },
+            {
+                "text": "Construir bases sólidas, automatizar procesos y crear defensas lógicas impenetrables.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "¿Qué te genera mayor curiosidad sobre el futuro de la humanidad?",
+        "options": [
+            {
+                "text": "Cómo la inteligencia artificial y la robótica transformarán la infraestructura de las ciudades.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Cómo cambiarán las expresiones culturales, el entretenimiento y los modelos escolares.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Cómo evolucionará el mercado laboral y las nuevas formas de comercio global.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Cómo las terapias genéticas y la medicina personalizada alargarán la vida humana.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Si tuvieras que escribir un artículo para un blog hoy mismo, el título más probable sería:",
+        "options": [
+            {
+                "text": "\"La importancia de la salud mental y física en tiempos de estrés continuo\".",
+                "category": "Salud"
+            },
+            {
+                "text": "\"10 pasos para transformar tu idea en una empresa rentable este mismo año\".",
+                "category": "Negocios"
+            },
+            {
+                "text": "\"Cómo la última actualización de procesadores cambiará nuestra tecnología\".",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "\"El poder de los colores y la narrativa para cambiar nuestra perspectiva del mundo\".",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "En una feria de ciencias o exposiciones, el stand que visitas primero es el de:",
+        "options": [
+            {
+                "text": "Muestras de tejidos bajo microscopios y simuladores de primeros auxilios.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Proyectos de emprendedores locales vendiendo productos innovadores.",
+                "category": "Salud"
+            },
+            {
+                "text": "Instalaciones audiovisuales interactivas y proyectos de diseño gráfico.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Prototipos de brazos robóticos y simulaciones de circuitos electrónicos.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Si te piden organizar un viaje grupal, tu principal aportación sería:",
+        "options": [
+            {
+                "text": "Trazar la ruta más eficiente usando mapas, herramientas GPS y calculando tiempos de traslado.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Diseñar un itinerario cultural lleno de museos, galerías, conciertos y sitios históricos.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Negociar los mejores precios de vuelos y hoteles para optimizar el presupuesto de todos.",
+                "category": "Salud"
+            },
+            {
+                "text": "Armar un botiquín de emergencias completo y asegurar que haya opciones de comida adecuada.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Lo que más admiras de una gran ciudad moderna es:",
+        "options": [
+            {
+                "text": "Su sistema de hospitales públicos y la calidad de vida de sus habitantes.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Su distrito financiero y la cantidad de oportunidades de inversión y corporativos que concentra.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Su arquitectura, la estética de sus parques y la vida cultural que ofrece en sus calles.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Su red de transporte público eficiente, puentes colgantes y sistemas automatizados.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Tienes una hora libre inesperada en una biblioteca enorme, ¿qué sección visitas?",
+        "options": [
+            {
+                "text": "Economía, biografías de empresarios exitosos o libros de marketing.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Manuales de lenguajes de programación, física cuántica o ingeniería estructural.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Anatomía, psicología del desarrollo, neurociencia o revistas médicas.",
+                "category": "Salud"
+            },
+            {
+                "text": "Historia del arte, métodos de enseñanza, literatura clásica o fotografía.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "En tu grupo de amigos o familia, a menudo eres quien:",
+        "options": [
+            {
+                "text": "Arregla los problemas con el internet, configura las computadoras o repara los gadgets.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Organiza las cooperaciones de dinero, reserva los lugares y gestiona los gastos compartidos.",
+                "category": "Salud"
+            },
+            {
+                "text": "Da los mejores consejos cuando alguien se siente mal física o emocionalmente.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Recomienda la mejor música, analiza películas a fondo o corrige la ortografía de los textos.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Un noticiero anuncia un gran descubrimiento mundial. ¿Cuál te emocionaría más?",
+        "options": [
+            {
+                "text": "La invención de una vacuna definitiva contra una enfermedad crónica global.",
+                "category": "Salud"
+            },
+            {
+                "text": "El hallazgo de una civilización perdida con arte y sistemas de escritura intactos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "El desarrollo de un motor cuántico que revolucionará la informática y la industria.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Una nueva alianza comercial y un modelo económico que erradicará la pobreza en una región.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Cuando miras un objeto cotidiano (como una silla ergonómica o un teléfono), piensas en:",
+        "options": [
+            {
+                "text": "Cuánto costó fabricarlo, cuál es su margen de ganancia y cómo se vende en el mercado.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Cómo la forma del objeto impacta en la postura, la salud visual y el bienestar del usuario.",
+                "category": "Salud"
+            },
+            {
+                "text": "Los materiales con los que está hecho, sus circuitos y cómo funciona su mecanismo interno.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Cómo los colores, las texturas y la tipografía afectan la experiencia visual del usuario.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si pudieras tener un \"superpoder\" intelectual en la vida real, elegirías:",
+        "options": [
+            {
+                "text": "Entender instantáneamente cómo funciona cualquier máquina y poder repararla.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Predecir las fluctuaciones del mercado, divisas y saber exactamente en qué invertir.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Aprender a tocar cualquier instrumento, pintar o dominar cualquier idioma al instante.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Detectar enfermedades a simple vista y saber cómo el cuerpo necesita ser tratado.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Frente a un debate polémico en redes sociales, tu análisis suele basarse en:",
+        "options": [
+            {
+                "text": "La moralidad, la ética, el contexto cultural y cómo esto afecta la educación de la sociedad.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Los datos duros, la lógica de los sistemas, las estadísticas y los hechos comprobables.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "El impacto psicológico y fisiológico que las decisiones tendrán en las personas involucradas.",
+                "category": "Salud"
+            },
+            {
+                "text": "Los costos, los beneficios económicos, los impuestos y la viabilidad comercial.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "¿Qué tipo de herramientas o software preferirías dominar a la perfección?",
+        "options": [
+            {
+                "text": "Entornos de desarrollo de código, AutoCAD, servidores o simuladores industriales.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Programas de edición de video, ilustración digital o plataformas de diseño interactivo.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Software de hojas de cálculo financieras complejas y gestión de proyectos empresariales.",
+                "category": "Salud"
+            },
+            {
+                "text": "Bases de datos epidemiológicas, monitores de signos vitales o pruebas psicométricas.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "El trabajo de tus sueños debería permitirte principalmente:",
+        "options": [
+            {
+                "text": "Expresar tu individualidad, diseñar conceptos visuales e inspirar a las siguientes generaciones.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Liderar equipos, tomar decisiones de riesgo calculadas y hacer crecer un imperio económico.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Resolver problemas técnicos sumamente complejos y crear sistemas automáticos innovadores.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Cuidar de otros, investigar curas y promover un estilo de vida mental y físicamente sano.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Si abrieras un canal de YouTube hoy, tus videos serían sobre:",
+        "options": [
+            {
+                "text": "Reseñas de hardware, tutoriales de programación en Python, o experimentos de termodinámica.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Críticas de cine y arquitectura, clases de pintura, o métodos de estudio efectivos.",
+                "category": "Salud"
+            },
+            {
+                "text": "Tips de ventas, análisis de empresas que fracasaron y cómo administrar las finanzas personales.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Rutinas de rehabilitación física, consejos de nutrición o análisis de la mente humana.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Lo que más te llama la atención de la naturaleza es:",
+        "options": [
+            {
+                "text": "Su belleza estética, los paisajes inspiradores, los sonidos y la armonía de los colores.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Las estructuras matemáticas perfectas que la componen, como la geometría de un panal.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Los recursos que puede ofrecer a la industria y cómo gestionarlos de forma rentable y sostenible.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Las propiedades medicinales de las plantas, la genética celular y la biología de los ecosistemas.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Cuando ves una película de ciencia ficción ambientada en el futuro, lo que más disfrutas es:",
+        "options": [
+            {
+                "text": "La dirección de arte, el diseño de vestuario, el guion y el mensaje filosófico detrás.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Entender cómo funciona la sociedad, la moneda, las corporaciones y el comercio en otros planetas.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Ver cómo la medicina avanzada trata heridas al instante, clona organismos o altera el ADN.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "El diseño lógico de las naves espaciales, la propulsión y las interfaces de las supercomputadoras.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Si fueras voluntario en un país en vías de desarrollo, tu labor ideal sería:",
+        "options": [
+            {
+                "text": "Ayudar a los artesanos locales a exportar sus productos, crear marcas y armar microempresas.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Instalar paneles solares, sistemas de purificación de agua y mejorar la infraestructura civil.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Trabajar en campañas de vacunación, realizar chequeos y asistir en clínicas comunitarias.",
+                "category": "Salud"
+            },
+            {
+                "text": "Construir escuelas, dar clases de alfabetización, teatro y fomentar las artes locales.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Imagina que participas en un \"Hackathon\" o concurso de proyectos. Tu rol en el equipo es:",
+        "options": [
+            {
+                "text": "Escribir el código, armar el hardware, soldar o estructurar la base de datos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Asegurarte de que el proyecto tenga sustento clínico o mejore la salud comunitaria.",
+                "category": "Salud"
+            },
+            {
+                "text": "Diseñar el logo, elegir la paleta de colores, la interfaz visual y redactar la presentación.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Crear el modelo de negocio, calcular los costos y hacer el \"pitch\" (venta) para los jueces.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "La materia o área del conocimiento que consideras más crucial para sostener el mundo es:",
+        "options": [
+            {
+                "text": "Literatura, filosofía, artes plásticas o historia.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Matemáticas, física, electrónica o informática.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Biología, química, anatomía o educación para la salud.",
+                "category": "Salud"
+            },
+            {
+                "text": "Economía, contabilidad, derecho o administración básica.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Cuando alguien te cuenta que empezó un nuevo proyecto independiente, tu primera pregunta es:",
+        "options": [
+            {
+                "text": "¿Cómo te sientes al respecto mentalmente y cómo impactará tu calidad de vida diaria?",
+                "category": "Salud"
+            },
+            {
+                "text": "¿Cuál es tu modelo de ingresos, cuánto invertiste y quién es tu mercado meta?",
+                "category": "Negocios"
+            },
+            {
+                "text": "¿De qué trata creativamente, cómo se ve el diseño y cuál es el concepto detrás de la idea?",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "¿Cómo funciona internamente la plataforma y qué herramientas tecnológicas estás utilizando?",
+                "category": "Ingeniería"
+            }
+        ]
+    },
+    {
+        "text": "Un ambiente caótico o muy desordenado te molesta principalmente porque:",
+        "options": [
+            {
+                "text": "Rompe la armonía visual, la paz del entorno y te impide concentrarte creativamente.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Representa pérdida de dinero, mala gestión administrativa y falta de liderazgo.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Es anti-higiénico, fomenta enfermedades, genera estrés y perjudica la salud mental.",
+                "category": "Salud"
+            },
+            {
+                "text": "Demuestra ineficiencia, falta de lógica en los procesos y una terrible pérdida de tiempo.",
+                "category": "Ingeniería"
+            }
+        ]
+    },
+    {
+        "text": "Si te regalan una suscripción anual a una revista especializada, preferirías que fuera de:",
+        "options": [
+            {
+                "text": "Avances médicos, bienestar integral, nutrición clínica y psicología contemporánea.",
+                "category": "Salud"
+            },
+            {
+                "text": "Ingeniería moderna, ciberseguridad, programación, robótica y mecánica automotriz.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Arquitectura de interiores, diseño gráfico, pedagogía y tendencias culturales.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Finanzas globales, startups tecnológicas, la bolsa de valores y negocios innovadores.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "En un museo interactivo inmenso, la sala en la que pasarías más tiempo es la de:",
+        "options": [
+            {
+                "text": "Pinturas del Renacimiento, esculturas clásicas y exposiciones de arte contemporáneo.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "La historia del comercio, monedas antiguas, rutas mercantiles y tratados internacionales.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Inventos de la Revolución Industrial, motores, circuitos y la historia de las telecomunicaciones.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "La evolución del cuerpo humano, modelos de ADN, esqueletos y la historia de la cirugía.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Cuando piensas en el éxito a largo plazo, lo mides principalmente por:",
+        "options": [
+            {
+                "text": "Los problemas tecnológicos complejos que has logrado resolver y los sistemas que creaste.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Tu nivel de ingresos, las propiedades que posees y tu total libertad financiera.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Tu capacidad de influir culturalmente, dejar una obra escrita\/visual o haber educado a otros.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "El bienestar pleno que tienes tú y la cantidad de vidas que has logrado mejorar o curar.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Si te nominaran a un premio Nobel, probablemente sería en la categoría de:",
+        "options": [
+            {
+                "text": "Medicina, por descubrir un tratamiento revolucionario o erradicar una epidemia.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Economía, por desarrollar un nuevo modelo financiero que estabiliza mercados emergentes.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Física o Química, por inventar un nuevo material superconductivo o procesador.",
+                "category": "Salud"
+            },
+            {
+                "text": "Literatura o Paz, por tus escritos inspiradores o tu labor comunitaria y educativa.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "¿Qué tipo de actividad te resulta más absorbente y te hace perder la noción del tiempo?",
+        "options": [
+            {
+                "text": "Pintar, diseñar, tocar un instrumento, leer una novela inmersiva o escribir historias.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Revisar cotizaciones, organizar tu agenda, planear presupuestos o leer sobre casos de éxito.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Hacer ejercicio intenso, preparar comidas macro-nutritivas o investigar sobre fisiología.",
+                "category": "Salud"
+            },
+            {
+                "text": "Armar cosas complejas, jugar videojuegos de estrategia logística o programar por hobby.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Para ti, el mayor desafío de la humanidad actual que debe resolverse urgentemente es:",
+        "options": [
+            {
+                "text": "Las pandemias, la mala alimentación procesada y los graves problemas de salud mental.",
+                "category": "Salud"
+            },
+            {
+                "text": "La transición a energías limpias, la ciberseguridad, la inteligencia artificial y la infraestructura.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "La inflación, el desempleo, la falta de inversión y la desigualdad económica global.",
+                "category": "Negocios"
+            },
+            {
+                "text": "La pérdida de valores, la falta de pensamiento crítico, el deterioro del arte y la crisis educativa.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si tuvieras que organizar el trabajo de un equipo para un proyecto escolar o profesional, tu primer paso sería:",
+        "options": [
+            {
+                "text": "Asignar roles basándote en la rentabilidad de cada tarea y establecer un presupuesto.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Diseñar la identidad visual del proyecto y asegurar que la presentación sea impecable.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Crear un repositorio o tablero para gestionar versiones, bases de datos y la lógica del sistema.",
+                "category": "Salud"
+            },
+            {
+                "text": "Asegurarte de que el ambiente de trabajo sea sano y que nadie sufra de estrés extremo o agotamiento.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Cuando una de tus herramientas de trabajo (como una laptop) se sobrecalienta o falla por exceso de uso, tu reacción es:",
+        "options": [
+            {
+                "text": "Investigar las especificaciones térmicas, monitorear el rendimiento del hardware y optimizar los procesos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Pensar en cómo la interrupción afecta tus ingresos o cómo calcular el costo de reemplazo.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Sentir frustración porque corta tu flujo creativo justo cuando estabas dándole forma a una idea.",
+                "category": "Salud"
+            },
+            {
+                "text": "Preocuparte por cómo la mala postura o el estrés por el fallo tecnológico afecta tu propia tensión muscular.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si tuvieras que diseñar una plataforma digital para pasantes o estudiantes, tu mayor enfoque estaría en:",
+        "options": [
+            {
+                "text": "Crear un modelo de suscripción que permita monetizar las conexiones entre estudiantes y empresas.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Desarrollar la arquitectura del \"backend\", los permisos de usuario y la seguridad de la base de datos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Diseñar una interfaz (UI) hermosa, intuitiva y que ofrezca una experiencia de usuario estimulante.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Incluir módulos que evalúen la salud mental de los estudiantes y prevengan el desgaste académico.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Imagina que ayudas a un negocio local, como una clínica veterinaria, a modernizarse. Tú te encargarías de:",
+        "options": [
+            {
+                "text": "Rediseñar su logotipo, elegir su paleta de colores y mejorar la estética de su sala de espera.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Optimizar sus márgenes de ganancia, gestionar su inventario y crear estrategias de fidelización.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Automatizar sus registros médicos y desplegar un sistema en la nube para gestionar citas.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Asegurar que los protocolos de higiene, esterilización y cuidado de los pacientes sean de primer nivel.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Si decides entrar en un periodo de alta disciplina y enfoque (\"modo monje\") durante unas semanas, lo harías para:",
+        "options": [
+            {
+                "text": "Sumergirte en la lectura de estados financieros, estrategias de mercado y expansión de un negocio.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Aislarte para pintar, escribir, diseñar o dominar una técnica artística compleja.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Calcular estrictamente tus macros, entrenar hipertrofia en el gimnasio y optimizar tu descanso.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Dominar un nuevo lenguaje de programación, configurar servidores o entender documentación técnica a fondo.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Al momento de preparar o elegir tus comidas diarias, tu prioridad es:",
+        "options": [
+            {
+                "text": "Que la presentación sea visualmente atractiva y explorar combinaciones de sabores únicos.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Cumplir con tus requerimientos de proteínas y calorías exactas para mejorar tu rendimiento físico.",
+                "category": "Salud"
+            },
+            {
+                "text": "Sistematizar la preparación para no perder tiempo o usar aplicaciones que atomicen la tarea.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Comprar los ingredientes al mejor precio posible para maximizar tu ahorro semanal.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "¿Cómo visualizas el uso ideal de la computación en la nube (Cloud Computing)?",
+        "options": [
+            {
+                "text": "Como una red global para procesar transacciones financieras a la velocidad de la luz.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Como un lienzo digital infinito donde creadores de todo el mundo pueden colaborar en tiempo real.",
+                "category": "Salud"
+            },
+            {
+                "text": "Como un ecosistema seguro de máquinas virtuales y servidores que soportan infraestructuras complejas.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Como una bóveda impenetrable para resguardar historiales médicos y datos genéticos vitales.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Cuando le explicas a una persona mayor cómo funciona una aplicación moderna (como pedir transporte o comida), te centras en:",
+        "options": [
+            {
+                "text": "Explicarle cómo los algoritmos de GPS y las bases de datos conectan al usuario con el conductor.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Detallarle cómo las empresas ajustan las tarifas dinámicas según la oferta y la demanda.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Ayudarle a entender la iconografía, los colores y cómo navegar visualmente por la pantalla.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Asegurarte de que se sienta cómoda, segura y sin ansiedad al usar la tecnología.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Es fin de semana y tienes tiempo libre para un proyecto personal. Eliges:",
+        "options": [
+            {
+                "text": "Elaborar un plan de negocios para esa idea de ventas que tienes en mente.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Ir al gimnasio a romper tu récord personal y luego estudiar anatomía o nutrición.",
+                "category": "Salud"
+            },
+            {
+                "text": "Configurar un entorno Linux, probar comandos en la terminal o armar circuitos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Ir a una exposición de arte, tomar fotografías o avanzar en una novela que estás escribiendo.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Frente a un problema técnico o de lógica, tu método para resolverlo es:",
+        "options": [
+            {
+                "text": "Imaginar soluciones fuera de lo común, dibujando diagramas mentales abstractos.",
+                "category": "Salud"
+            },
+            {
+                "text": "Diagnosticar la raíz del problema observando los \"síntomas\" y haciendo pruebas controladas.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Depurar paso a paso (debugging) hasta aislar el fallo exacto en la estructura del sistema.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Evaluar cuánto dinero o recursos costará el problema si no se arregla inmediatamente.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si te regalan una tarjeta de regalo para una librería, el libro que te llevas a casa trata sobre:",
+        "options": [
+            {
+                "text": "Las bases del diseño gráfico, tipografía o la historia de la pedagogía moderna.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Patrones de arquitectura de software, cálculo diferencial o física de partículas.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "El impacto del sueño y la dieta en la longevidad y el rendimiento humano.",
+                "category": "Salud"
+            },
+            {
+                "text": "Cómo negociar contratos, invertir en bienes raíces o la biografía de un gran inversor.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "El área de trabajo ideal en tu casa consistiría en:",
+        "options": [
+            {
+                "text": "Un escritorio ergonómico que cuide tu postura, con medidores de calidad del aire y luz natural.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Múltiples monitores, una terminal abierta, teclados mecánicos y componentes a la mano.",
+                "category": "Salud"
+            },
+            {
+                "text": "Un restirador, tabletas de dibujo, materiales de papelería y paneles de inspiración visual.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Una agenda impecable, pizarras con proyecciones financieras y una buena cámara para juntas.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "¿Qué tipo de acertijos mentales disfrutas más?",
+        "options": [
+            {
+                "text": "Los que implican administrar recursos limitados para obtener la mayor cantidad de puntos o dinero.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Los de lógica secuencial, donde si X es verdadero, entonces Y debe calcularse como Z.",
+                "category": "Salud"
+            },
+            {
+                "text": "Los que requieren descifrar el estado emocional o las motivaciones ocultas de una persona.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Los de tipo espacial o visual, donde debes imaginar figuras rotando en tres dimensiones.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "¿Cuál es tu postura principal frente al avance de la Inteligencia Artificial?",
+        "options": [
+            {
+                "text": "Es una herramienta increíble para generar nuevos estilos visuales y apoyar la educación.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Es fascinante a nivel de código, redes neuronales y optimización de hardware.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Es un riesgo u oportunidad para automatizar empleos y reducir costos operativos corporativos.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Es prometedora para el diagnóstico temprano de enfermedades y el desarrollo de fármacos.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Si te invitaran a dar una clase maestra en una universidad, el tema sería:",
+        "options": [
+            {
+                "text": "Introducción a las Finanzas y Desarrollo de Modelos de Negocio rentables.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Kinesiología, Nutrición y el impacto del estilo de vida en el cuerpo humano.",
+                "category": "Salud"
+            },
+            {
+                "text": "Estructuras de Bases de Datos y Lógica de Programación Backend.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Historia del Cine, Comunicación Visual y Expresión Artística.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Durante una época de mucho estrés (exámenes o entregas), tu mecanismo de defensa es:",
+        "options": [
+            {
+                "text": "Delejar tareas, hacer un análisis de riesgos y enfocarte solo en lo que da más valor.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Tratar de expresar esa frustración tocando un instrumento, dibujando o escribiendo.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Monitorear tu respiración, cuidar tus horas de sueño y no saltarte las comidas nutritivas.",
+                "category": "Salud"
+            },
+            {
+                "text": "Sistematizar todo, crear scripts para automatizar el trabajo y organizar todo en carpetas lógicas.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Al investigar sobre la compra de un automóvil, lo primero que analizas es:",
+        "options": [
+            {
+                "text": "El diseño aerodinámico, las líneas de la carrocería y el color exterior.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "El torque, la eficiencia térmica del motor y el sistema electrónico interno.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "El valor de reventa, los planes de financiamiento y las tasas de interés de la agencia.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Las certificaciones de seguridad, las bolsas de aire y la ergonomía de los asientos.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Para ti, el indicador definitivo de que una aplicación fue bien desarrollada es que:",
+        "options": [
+            {
+                "text": "Tiene una interfaz hermosa, animaciones fluidas y una tipografía perfecta.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Responde en milisegundos, no consume excesiva memoria RAM y su código es limpio.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Fomenta hábitos positivos, no genera adicción y cuida la salud visual de los usuarios.",
+                "category": "Salud"
+            },
+            {
+                "text": "Tiene un sistema de pago sin fricciones y un embudo de ventas que convierte usuarios en clientes.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "¿Cómo interpretas mejor grandes cantidades de datos estadísticos?",
+        "options": [
+            {
+                "text": "Viéndolos como métricas de crecimiento, pérdidas y oportunidades de inversión.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Convirtiéndolos en infografías coloridas y narrativas fáciles de entender para cualquiera.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Tratándolos como entradas para un algoritmo que debe procesarlos eficientemente.",
+                "category": "Salud"
+            },
+            {
+                "text": "Analizándolos como signos vitales que indican si una población está sana o en riesgo.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si un electrodoméstico se rompe en tu casa, tu primer impulso es:",
+        "options": [
+            {
+                "text": "Buscar tutoriales en video, desarmarlo con un destornillador y probar los circuitos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Pensar en cómo puedes reutilizar sus partes para algún proyecto de diseño o escultura.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Evaluar si es un riesgo eléctrico o si su ausencia perjudica la alimentación familiar.",
+                "category": "Salud"
+            },
+            {
+                "text": "Revisar inmediatamente la garantía y calcular si es más barato repararlo o comprar uno nuevo.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Cuando viajas a una ciudad desconocida, el lugar que te parece imperdible es:",
+        "options": [
+            {
+                "text": "Las megaobras de ingeniería, puentes emblemáticos o plantas industriales.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "El distrito financiero, para observar el dinamismo económico y comercial del lugar.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Los mercados de comida saludable, farmacias tradicionales o centros de retiro.",
+                "category": "Salud"
+            },
+            {
+                "text": "Los museos de arte contemporáneo, galerías o universidades históricas.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si te suscribes a un boletín de noticias (newsletter), te gustaría que tratara sobre:",
+        "options": [
+            {
+                "text": "Tendencias de mercado, startups emergentes y bolsa de valores.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Actualizaciones de frameworks, ciberseguridad y lanzamientos de procesadores.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Descubrimientos de vacunas, psicología moderna y tips de longevidad.",
+                "category": "Salud"
+            },
+            {
+                "text": "Reseñas literarias, análisis de tendencias de diseño y técnicas pedagógicas.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Lo que más respetas en un profesional de cualquier área es:",
+        "options": [
+            {
+                "text": "Su empatía, su tacto humano y su dedicación al servicio de los vulnerables.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Su precisión técnica, su lógica implacable y su habilidad para construir sistemas.",
+                "category": "Salud"
+            },
+            {
+                "text": "Su visión comercial, su capacidad de persuasión y su liderazgo empresarial.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Su originalidad, su creatividad y su talento para comunicar emociones.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si juegas un videojuego de rol (RPG) o estrategia, tu clase o rol preferido es:",
+        "options": [
+            {
+                "text": "El que gestiona la economía interna del juego, el inventario y comercia con otros jugadores.",
+                "category": "Negocios"
+            },
+            {
+                "text": "El curandero o \"support\" que mantiene vivo al equipo y elimina efectos negativos.",
+                "category": "Salud"
+            },
+            {
+                "text": "El que explora el \"lore\" (la historia), disfruta de la banda sonora y aprecia los paisajes.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "El ingeniero que construye torretas, automatiza defensas o mejora las herramientas.",
+                "category": "Ingeniería"
+            }
+        ]
+    },
+    {
+        "text": "¿Cuál de estos títulos profesionales resuena más con la cima de tus aspiraciones?",
+        "options": [
+            {
+                "text": "Director Creativo, Artista Reconocido o Rector de una institución educativa.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Director de Operaciones (CEO), Inversor de Capital o Fundador de una multinacional.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Jefe de Ingenieros (CTO), Arquitecto de Software o Investigador de Robótica.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Jefe Médico, Investigador Jefe en Biomedicina o Especialista en Salud Pública.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Si pudieras elegir una noticia principal para leer en el periódico mañana, sería:",
+        "options": [
+            {
+                "text": "\"Gran fusión corporativa cambiará el rumbo de la economía global este año\".",
+                "category": "Negocios"
+            },
+            {
+                "text": "\"Se anuncia un avance histórico en la fabricación de microprocesadores cuánticos\".",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "\"Descubren un archivo inédito con obras literarias perdidas del siglo XX\".",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "\"Aprueban un nuevo tratamiento no invasivo que cura el insomnio crónico\".",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Mientras conduces o viajas en transporte, el podcast ideal para escuchar trata de:",
+        "options": [
+            {
+                "text": "Análisis profundo del cine independiente, historia de la música o literatura.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Estrategias de inversión, bienes raíces y cómo alcanzar la libertad financiera.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Psicología de la motivación, manejo de la ansiedad y creación de hábitos saludables.",
+                "category": "Salud"
+            },
+            {
+                "text": "Cómo se construyen los puentes más largos del mundo y grandes obras de infraestructura.",
+                "category": "Ingeniería"
+            }
+        ]
+    },
+    {
+        "text": "Cuando eras niño, tu tipo de juego favorito solía involucrar:",
+        "options": [
+            {
+                "text": "Armar legos, desarmar carritos de fricción o intentar construir inventos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Jugar al doctor, curar a tus peluches o rescatar insectos\/animales en el jardín.",
+                "category": "Salud"
+            },
+            {
+                "text": "Vender dulces, intercambiar cartas buscando obtener la mejor colección o ventaja.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Dibujar todo el día, disfrazarte, inventar obras de teatro o escribir cuentos.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "¿Qué tipo de documental biográfico preferirías ver un domingo por la tarde?",
+        "options": [
+            {
+                "text": "La vida de los grandes músicos clásicos o los pintores del Renacimiento.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Los misterios de la neurociencia y los pioneros en cirugías complejas.",
+                "category": "Salud"
+            },
+            {
+                "text": "La historia de cómo una persona humilde construyó un imperio multimillonario.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "La historia de la internet, los primeros hackers y los creadores de software.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Si el gobierno aprueba una nueva ley importante, lo primero que te preguntas es:",
+        "options": [
+            {
+                "text": "¿Cómo afectará la logística, la infraestructura de telecomunicaciones y el transporte?",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "¿Qué nuevos impuestos se aplicarán y cómo afectará esto a las pequeñas empresas?",
+                "category": "Negocios"
+            },
+            {
+                "text": "¿Aumentará o disminuirá el presupuesto para hospitales y atención médica pública?",
+                "category": "Salud"
+            },
+            {
+                "text": "¿Cómo impactará esto en el sistema educativo y el apoyo a la cultura nacional?",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si tuvieras un pase VIP gratuito para asistir a una gran convención, elegirías:",
+        "options": [
+            {
+                "text": "Un congreso internacional de psiquiatría, bienestar holístico y neurociencia.",
+                "category": "Salud"
+            },
+            {
+                "text": "Una expo de vanguardia sobre robótica, inteligencia artificial y automatización.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "La feria internacional del libro, diseño gráfico y tecnologías de la educación.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Una cumbre mundial de liderazgo, emprendimiento y fondos de inversión.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "En tu teléfono móvil, las aplicaciones que más revisas o utilizas (fuera de redes sociales) son:",
+        "options": [
+            {
+                "text": "Editores de fotografía, aplicaciones de dibujo, reproductores de música o plataformas de lectura.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Monitores de sueño, contadores de pasos, meditación o calculadoras de calorías.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Aplicaciones bancarias, control de gastos, cotizadores de divisas o bolsa de valores.",
+                "category": "Salud"
+            },
+            {
+                "text": "Herramientas de automatización, widgets de rendimiento del sistema o terminales de código.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Cuando te enfrentas a un problema abstracto o un \"acertijo de la vida real\", tu mente intenta:",
+        "options": [
+            {
+                "text": "Ver la imagen completa, apreciar los matices emocionales y encontrar una solución creativa.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Maximizar el resultado positivo invirtiendo la menor cantidad de recursos y tiempo.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Entender qué le falta al entorno o a la persona para restaurar su equilibrio y bienestar.",
+                "category": "Salud"
+            },
+            {
+                "text": "Encontrar el patrón lógico y matemático detrás del caos para sistematizar una solución.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si te quedaras varado en una isla desierta con un grupo de personas, tu rol natural sería:",
+        "options": [
+            {
+                "text": "Mantener la moral alta, contar historias alrededor de la fogata y documentar la experiencia.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Construir un refugio estructuralmente resistente y diseñar trampas para pescar o cazar.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Organizar el racionamiento de la comida y negociar las tareas para que todos trabajen eficientemente.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Identificar plantas que puedan ser medicinales, purificar el agua y curar a los heridos.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Al observar un puente colgante gigantesco, tu primer pensamiento es:",
+        "options": [
+            {
+                "text": "\"Qué belleza arquitectónica, me pregunto en qué estilo se inspiró el diseñador\".",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "\"Debe haber costado una fortuna; seguro mejoró muchísimo el comercio en esta región\".",
+                "category": "Negocios"
+            },
+            {
+                "text": "\"Me pregunto cómo calcularon la tensión de los cables de acero para soportar ese peso\".",
+                "category": "Salud"
+            },
+            {
+                "text": "\"Espero que los estándares de seguridad sean altos para evitar accidentes de los conductores\".",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "¿Cuál es tu comportamiento típico cuando vas a hacer las compras al supermercado?",
+        "options": [
+            {
+                "text": "Te fijas mucho en el diseño de los empaques nuevos, la publicidad y los colores de las marcas.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Usas las cajas de auto-cobro o buscas la ruta más lógica por los pasillos para salir rápido.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Lees las etiquetas nutricionales cuidadosamente y evitas productos ultraprocesados.",
+                "category": "Salud"
+            },
+            {
+                "text": "Comparas precios por gramo, buscas las promociones y te aseguras de no salirte del presupuesto.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "De los siguientes escenarios, ¿cuál te parece el error profesional más imperdonable?",
+        "options": [
+            {
+                "text": "Cometer un plagio, robar la idea creativa de alguien más o perder la originalidad.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Una negligencia por falta de cuidado que termina lastimando física o mentalmente a una persona.",
+                "category": "Salud"
+            },
+            {
+                "text": "Un error de cálculo estructural o de código que tira por completo un servidor o un edificio.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Una mala decisión financiera impulsiva que hace perder miles de pesos a tu equipo.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si pudieras elegir a un mentor para que te guiara durante un año, buscarías a:",
+        "options": [
+            {
+                "text": "El fundador de una exitosa empresa multinacional de la lista Fortune 500.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Un ganador del premio Óscar a mejor dirección o un Premio Nobel de Literatura.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "El director general de la Organización Mundial de la Salud (OMS).",
+                "category": "Salud"
+            },
+            {
+                "text": "Un ingeniero jefe de proyectos espaciales de la NASA o SpaceX.",
+                "category": "Ingeniería"
+            }
+        ]
+    },
+    {
+        "text": "Si juegas un videojuego, ¿en qué aspecto te concentras más intuitivamente?",
+        "options": [
+            {
+                "text": "En cuidar las barras de vida de tu personaje y tu equipo, buscando pociones o curaciones.",
+                "category": "Salud"
+            },
+            {
+                "text": "En acumular oro, dominar la casa de subastas del juego e intercambiar objetos de valor.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "En optimizar tu base, hacer \"min-maxing\" de tus estadísticas y automatizar defensas.",
+                "category": "Negocios"
+            },
+            {
+                "text": "En explorar el mundo abierto, hablar con los personajes y disfrutar la banda sonora.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si te regalaran una biografía, preferirías que fuera sobre:",
+        "options": [
+            {
+                "text": "Warren Buffett, Steve Jobs o grandes titanes de los negocios.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Florence Nightingale, Sigmund Freud o pioneros de la salud.",
+                "category": "Salud"
+            },
+            {
+                "text": "Nikola Tesla, Alan Turing o grandes mentes de la lógica y la ingeniería.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Frida Kahlo, Gabriel García Márquez o íconos de la cultura y el arte.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Lo que más te genera estrés o ansiedad en el entorno laboral o escolar es:",
+        "options": [
+            {
+                "text": "Los sistemas ineficientes, el internet lento, el software lleno de errores o los aparatos rotos.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Ver a un compañero sufriendo estrés extremo, agotamiento o problemas de salud sin poder ayudar.",
+                "category": "Salud"
+            },
+            {
+                "text": "Los ambientes grises, monótonos, la censura y la falta total de expresión personal.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Las deudas imprevistas, los proyectos que no generan valor y el estancamiento profesional.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "Si tuvieras una \"varita mágica\" para solucionar un solo problema global, elegirías:",
+        "options": [
+            {
+                "text": "Crear fuentes de energía ilimitada, limpia y perfeccionar la infraestructura mundial.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Erradicar todas las enfermedades crónicas y asegurar una longevidad sana para todos.",
+                "category": "Salud"
+            },
+            {
+                "text": "Eliminar la pobreza extrema creando un sistema económico y comercial perfectamente justo.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Garantizar que todos los seres humanos tengan acceso a educación de calidad y expresión cultural.",
+                "category": "Artes\/Educación"
+            }
+        ]
+    },
+    {
+        "text": "En la entrega final de un proyecto en equipo, tú eres la persona que:",
+        "options": [
+            {
+                "text": "Presenta el proyecto frente al jurado o clientes, enfocado en convencerlos y \"vender\" la idea.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Medió los conflictos durante el semestre y se aseguró de que el grupo no colapsara por estrés.",
+                "category": "Salud"
+            },
+            {
+                "text": "Estructuró toda la parte técnica, los cálculos o la programación para que funcione sin fallas.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Le dio el formato final, diseñó la presentación y se aseguró de que la ortografía sea impecable.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Te entregan un conjunto de datos (dataset) de 10,000 líneas. Lo primero que haces es:",
+        "options": [
+            {
+                "text": "Meterlo a un script de Python o SQL para limpiarlo, procesarlo y estructurarlo.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Hacer una gráfica o infografía interactiva hermosa para que cualquiera pueda entenderlos.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Buscar tendencias sobre la esperanza de vida, tasas de natalidad o enfermedades de la población.",
+                "category": "Salud"
+            },
+            {
+                "text": "Pronosticar las ventas del próximo trimestre y encontrar áreas de oportunidad comercial.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Cuando tienes que debatir y defender tu punto de vista, te apoyas principalmente en:",
+        "options": [
+            {
+                "text": "Leyes de la física, matemáticas, lógica estricta y pruebas de concepto tangibles.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Argumentos filosóficos, historia, referencias literarias y sociología.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Estadísticas de mercado, márgenes de riesgo y costo de oportunidad.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Estudios clínicos, impacto psicológico y la ética del cuidado humano.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Si inspeccionamos tu biblioteca personal, encontraríamos principalmente:",
+        "options": [
+            {
+                "text": "Libros de finanzas, liderazgo, administración de empresas y biografías de millonarios.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Manuales técnicos, libros de ciencia ficción dura, matemáticas o programación.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Novelas clásicas, libros de poesía, historia del arte o teorías pedagógicas.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Libros de anatomía, superación personal, nutrición, dietética o psicología.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Si tuvieras 1 millón de dólares destinados obligatoriamente a la donación, los darías a:",
+        "options": [
+            {
+                "text": "Un laboratorio de investigación en inteligencia artificial, energías renovables o robótica.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Un hospital infantil, clínicas rurales o un centro de investigación contra el cáncer.",
+                "category": "Salud"
+            },
+            {
+                "text": "Un fondo de becas para artistas emergentes y para mejorar escuelas en zonas marginadas.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Una incubadora de negocios que dé microcréditos a emprendedores de bajos recursos.",
+                "category": "Negocios"
+            }
+        ]
+    },
+    {
+        "text": "Cuando un amigo te pide consejo sobre una nueva idea que tuvo, tu mente rápidamente piensa en:",
+        "options": [
+            {
+                "text": "Cómo puede monetizarla, escalarla y si hay un mercado dispuesto a pagar por ello.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Cuál es el mensaje profundo que quiere transmitir al mundo con esa idea.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "La viabilidad técnica, qué herramientas de software o hardware necesita para construirla.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Si ese proyecto le hará bien a su salud física y mental o si lo va a agotar demasiado.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "En el fondo, tu objetivo máximo en el ámbito profesional es:",
+        "options": [
+            {
+                "text": "Inventar o construir algo que cambie la forma lógica en que funciona el mundo.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Construir un imperio comercial y tener seguridad y libertad financiera absoluta.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Educar a una nueva generación, inspirar a otros o crear una obra maestra eterna.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "Salvar vidas, aliviar el sufrimiento y dejar un legado de bienestar en la sociedad.",
+                "category": "Salud"
+            }
+        ]
+    },
+    {
+        "text": "Al mirar las estrellas en una noche despejada, lo que más te fascina es:",
+        "options": [
+            {
+                "text": "La mitología detrás de las constelaciones, la poesía del cosmos y lo que inspiran al ser humano.",
+                "category": "Ingeniería"
+            },
+            {
+                "text": "Pensar en las distancias matemáticas, la física de las órbitas y la ingeniería necesaria para llegar allí.",
+                "category": "Artes\/Educación"
+            },
+            {
+                "text": "La posibilidad futura de una industria minera en asteroides y el comercio interplanetario.",
+                "category": "Negocios"
+            },
+            {
+                "text": "Lo frágil que es la biología humana frente a la inmensidad y las condiciones extremas del espacio.",
+                "category": "Salud"
+            }
+        ]
+    }
+]
